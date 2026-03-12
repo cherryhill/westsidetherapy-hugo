@@ -1,0 +1,41 @@
+{{ define "main" }}
+<article class="page page-contact">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+
+    <section class="contact-form-section">
+      <h2>Contact Me</h2>
+      <p>Email me if you have any questions.</p>
+
+      <form action="{{ .Site.Params.formAction }}" method="POST" class="contact-form">
+        <input type="hidden" name="_subject" value="Message from Westside Therapy website">
+        <!-- Honeypot spam protection -->
+        <input type="text" name="_gotcha" style="display:none">
+
+        <div class="form-field">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject">
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+
+        <button type="submit" class="submit-button">Send Message</button>
+      </form>
+    </section>
+  </div>
+</article>
+{{ end }}

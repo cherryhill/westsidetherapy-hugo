@@ -1,0 +1,61 @@
+{{ define "main" }}
+<div class="home-hero">
+  <div class="container">
+    <div class="hero-inner">
+      <img src="{{ "images/judy-bio-pic.jpg" | relURL }}"
+           alt="Pic of Judy dressed in all black leaning up against concrete wall."
+           class="hero-photo">
+      <div class="hero-text">
+        {{ .Content }}
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="home-section practice">
+  <div class="container">
+    <h2>My Practice</h2>
+    <p>I can help you sort through the confusion, disappointment, and pain you live with daily. With understanding, support, and encouragement, feelings of confidence begin to emerge. Our therapeutic connection enhances your personal resources, relationships and communication skills.</p>
+    <p><a class="text-link" href="{{ "/my-practice/" | relURL }}">Learn More About My Practice</a></p>
+  </div>
+</section>
+
+<section class="home-section services">
+  <div class="container">
+    <h2>Services &amp; Specialties</h2>
+    <ul class="services-list">
+      <li>Psychoanalysis</li>
+      <li>Individual Psychotherapy</li>
+      <li>Adolescent Psychotherapy</li>
+      <li>Couples Counseling</li>
+      <li>Relationships</li>
+      <li>Life Transitions</li>
+      <li>Loss/Grief</li>
+      <li>Anger Management</li>
+      <li>Anxiety</li>
+      <li>Depression</li>
+      <li>Coping Skills</li>
+      <li>Self Esteem</li>
+      <li>Meditation</li>
+      <li>Money Matters</li>
+      <li>Family Conflict</li>
+      <li>Overcoming Disappointments</li>
+      <li>Teletherapy is available</li>
+    </ul>
+    <p><a class="text-link" href="{{ "/services/" | relURL }}">More Information About My Services</a></p>
+  </div>
+</section>
+
+<section class="home-section location">
+  <div class="container">
+    <h2>Office Location</h2>
+    <img src="{{ "images/office-location.png" | relURL }}"
+         alt="Google Map showing the Westside Therapy office location."
+         class="map-image">
+    <address>
+      {{ $.Site.Params.address }}<br>
+      Phone: <a href="{{ $.Site.Params.phoneLink }}">{{ $.Site.Params.phone }}</a>
+    </address>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,48 @@
+baseURL = "https://westsidetherapy.com/"
+languageCode = "en-us"
+title = "Judy Kann - PsyD, LCSW | Westside Therapy"
+theme = ""   # using layouts directly (no external theme)
+
+[params]
+  phone      = "310.390.4242 / 310.497.8094"
+  phoneLink  = "tel:13103904242"
+  address    = "11600 Washington Pl., Suite 105, Los Angeles CA 90066"
+  tagline    = "Westside Therapy"
+  # Formspree endpoint — replace YOUR_FORM_ID after signing up at formspree.io
+  formAction = "https://formspree.io/f/xreykakg"
+
+[menu]
+  [[menu.main]]
+    name   = "About"
+    url    = "/about/"
+    weight = 1
+    title  = "Learn more about Judy Kann and her background."
+  [[menu.main]]
+    name   = "Why Therapy"
+    url    = "/why-therapy/"
+    weight = 2
+  [[menu.main]]
+    name   = "My Practice"
+    url    = "/my-practice/"
+    weight = 3
+    title  = "Read and learn about my private practice."
+  [[menu.main]]
+    name   = "Services"
+    url    = "/services/"
+    weight = 4
+    title  = "Learn more about the services Judy Kann offers for her patients."
+  [[menu.main]]
+    name   = "Contact"
+    url    = "/contact/"
+    weight = 5
+    title  = "Contact Judy Kann."
+  [[menu.main]]
+    name   = "Forms"
+    url    = "/forms/"
+    weight = 6
+    title  = "New patient forms can be downloaded from this page to be printed out."
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true   # allow raw HTML in markdown files

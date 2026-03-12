@@ -1,0 +1,50 @@
+[build]
+  command   = "hugo --minify"
+  publish   = "public"
+
+[build.environment]
+  HUGO_VERSION         = "0.120.0"
+  HUGO_ENABLEGITINFO   = "true"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options        = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy        = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/files/*"
+  [headers.values]
+    Content-Disposition = "attachment"
+
+# Redirect old Drupal index.php URLs (Google may have them indexed)
+[[redirects]]
+  from   = "/index.php/about"
+  to     = "/about/"
+  status = 301
+
+[[redirects]]
+  from   = "/index.php/why-therapy"
+  to     = "/why-therapy/"
+  status = 301
+
+[[redirects]]
+  from   = "/index.php/my-practice"
+  to     = "/my-practice/"
+  status = 301
+
+[[redirects]]
+  from   = "/index.php/services"
+  to     = "/services/"
+  status = 301
+
+[[redirects]]
+  from   = "/index.php/contact"
+  to     = "/contact/"
+  status = 301
+
+[[redirects]]
+  from   = "/index.php/forms"
+  to     = "/forms/"
+  status = 301
