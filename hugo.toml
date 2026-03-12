@@ -1,7 +1,7 @@
 baseURL = "https://westsidetherapy.com/"
 languageCode = "en-us"
 title = "Judy Kann - PsyD, LCSW | Westside Therapy"
-theme = ""   # using layouts directly (no external theme)
+# theme = ""   # using layouts directly (no external theme)
 
 [params]
   phone      = "310.390.4242 / 310.497.8094"
